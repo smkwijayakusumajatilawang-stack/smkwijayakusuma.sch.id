@@ -11,8 +11,6 @@ featuredimage:
     AKL, DKV, dan MPLB."'
 location: Jatilawang, Banyumas Jawa Tengah
 ---
-
-
 > "Daftar siswa berprestasi SMK Wijayakusuma Jatilawang peraih peringkat paralel dan nilai tertinggi Tes Kemampuan Akademik (TKA) 2026 dari jurusan AKL, DKV, dan MPLB."
 
 **Jatilawang** — Keluarga besar **SMK Wijayakusuma Jatilawang** kembali menorehkan tinta emas di bidang akademik. Sejumlah siswa dari berbagai kompetensi keahlian berhasil meraih pencapaian membanggakan dalam **Tes Kemampuan Akademik (TKA) 2026**, baik pada kategori peringkat paralel maupun nilai tertinggi di mata pelajaran wajib dan pilihan.
@@ -46,4 +44,10 @@ Seluruh civitas academica SMK Wijayakusuma Jatilawang mengucapkan selamat dan su
 
 ### Informasi Penerimaan Murid Baru (PMB)
 
-Bagi calon peserta didik dan orang tua yang ingin menjadi bagian dari generasi unggul dan berprestasi di SMK Wijayakusuma Jatilawang, informasi lebih lanjut mengenai Penerimaan Murid Baru (PMB) dapat diakses melalui
+Bagi calon peserta didik dan orang tua yang ingin menjadi bagian dari generasi unggul dan berprestasi di SMK Wijayakusuma Jatilawang, informasi lebih lanjut mengenai Penerimaan Murid Baru (PMB) dapat diakses melalui 
+
+**WhatsApp Info PMB:** 0812-2726-0668
+
+**Website Resmi:** [https://smkwijayakusuma.sch.id](https://smkwijayakusuma.sch.id/)
+
+**Media Sosial:** @SMK_Wijayakusuma_Jatilawang (TikTok, Facebook, X, Instagram, dan YouTube
